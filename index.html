@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Тренажёр по программированию</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="hero">
+      <div>
+        <p class="label">OpenRouter AI Tutor</p>
+        <h1>Тренажёр по программированию</h1>
+        <p class="subtitle">Реши задачу, введи код и отправь его на проверку нейросети.</p>
+      </div>
+      <div class="badge">JavaScript + HTML + CSS</div>
+    </section>
+
+    <section class="layout">
+      <aside class="task-panel">
+        <div class="task-header">
+          <span id="taskNumber">Задание 1</span>
+          <span id="taskLevel">Базовый уровень</span>
+        </div>
+        <h2 id="taskTitle">Загрузка...</h2>
+        <p id="taskDescription"></p>
+
+        <div class="requirements">
+          <h3>Требования</h3>
+          <ul id="taskRequirements"></ul>
+        </div>
+
+        <div class="buttons">
+          <button id="prevTask" type="button">← Предыдущее</button>
+          <button id="nextTask" type="button">Следующее →</button>
+        </div>
+      </aside>
+
+      <section class="work-panel">
+        <div class="editor-header">
+          <span>Ответ пользователя</span>
+          <button id="insertTemplate" type="button">Вставить шаблон</button>
+        </div>
+
+        <textarea id="codeInput" spellcheck="false" placeholder="Введите здесь свой код..."></textarea>
+
+        <div class="actions">
+          <button id="checkAnswer" class="primary" type="button">Проверить через нейросеть</button>
+          <button id="clearCode" type="button">Очистить</button>
+        </div>
+
+        <div class="result">
+          <h3>Результат проверки</h3>
+          <div id="status" class="status muted">Проверка ещё не выполнялась.</div>
+          <pre id="aiResponse">После нажатия кнопки здесь появится комментарий нейросети.</pre>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="tasks.js"></script>
+  <script src="ai.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
